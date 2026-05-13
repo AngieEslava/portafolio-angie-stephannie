@@ -85,3 +85,22 @@
   margin: 0 0 12px 0;
   margin-bottom: 32px;
 }
+
+@media (max-width: 768px) {
+  .contacto {
+    margin: 40px 20px 0;
+  }
+
+  .contacto-info {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .footer-line {
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-align: center;
+    padding: 16px 20px 32px;
+  }
+}

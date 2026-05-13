@@ -128,3 +128,14 @@
   text-transform: uppercase;
   color: var(--rust);
 }
+
+@media (max-width: 768px) {
+  .obras-grid {
+    grid-template-columns: 1fr;
+    margin: 20px 20px 0;
+  }
+
+  .section-header {
+    padding: 40px 20px 0;
+  }
+}

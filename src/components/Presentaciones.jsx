@@ -22,7 +22,7 @@ function Presentaciones() {
         <div className="evento-media evento-media--video">
           <div className="evento-fotos-stack">
             <img src={foto1SJ} alt="San Jerónimo 1" className="evento-foto" />
-            <img src={foto2SJ} alt="San Jerónimo 2" className="evento-foto" />
+            <img src={foto2SJ} alt="San Jerónimo 2" className="evento-foto evento-foto-derecha" />
           </div>
           <div className="evento-video-wrap">
             <video

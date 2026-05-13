@@ -44,3 +44,14 @@
   color: var(--rust);
   font-style: italic;
 }
+
+@media (max-width: 768px) {
+  .filosofia {
+    padding: 32px 20px;
+  }
+
+  .cols-2 {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

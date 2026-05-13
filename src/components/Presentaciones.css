@@ -67,7 +67,9 @@
 .evento-media--dos {
   grid-template-columns: repeat(2, 1fr);
 }
-
+.evento-foto-derecha {
+  object-position: right center;
+}
 .evento-foto {
   width: 100%;
   height: auto;
@@ -148,4 +150,41 @@
   height: 100%;
   width: 100%;
   object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .presentaciones {
+    margin: 40px 20px 0;
+    padding: 28px 20px;
+  }
+
+  .evento {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .evento-media {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .evento-media--video {
+    grid-template-columns: 1fr;
+  }
+
+  .evento-fotos-stack {
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  .evento-fotos-stack .evento-foto {
+    width: 33%;
+  }
+
+  .evento-fotos-stack .evento-foto:last-child {
+    width: 64%;
+  }
+
+  .evento-media--dos {
+    grid-template-columns: 1fr 1fr;
+  }
 }

@@ -99,3 +99,26 @@ body {
 .masthead-nav a:hover {
   color: var(--rust);
 }
+
+@media (max-width: 768px) {
+  .masthead {
+    padding: 12px 20px 0;
+  }
+
+  .masthead-top {
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-align: center;
+  }
+
+  .name-display {
+    font-size: clamp(36px, 12vw, 64px);
+  }
+
+  .masthead-nav {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
