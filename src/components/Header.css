@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+  --ink: #1a1410;
+  --paper: #f5f0e8;
+  --cream: #ede6d6;
+  --rust: #8b3a1f;
+  --gold: #c4922a;
+  --muted: #6b5e4e;
+  --rule: rgba(26,20,16,0.15);
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'EB Garamond', serif;
+  margin: 0;
+  padding: 0;
+}
+
+.masthead {
+  border-bottom: 3px double var(--ink);
+  padding: 12px 60px 0;
+}
+
+.masthead-top {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 8px;
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.masthead-title {
+  text-align: center;
+  padding: 24px 0 20px;
+}
+
+.name-display {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(52px, 8vw, 96px);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  line-height: 0.9;
+  color: var(--ink);
+  margin: 0;
+}
+
+.name-display em {
+  font-style: italic;
+  color: var(--rust);
+}
+
+.tagline {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.tagline::before, .tagline::after {
+  content: '';
+  display: block;
+  height: 1px;
+  width: 60px;
+  background: var(--muted);
+}
+
+.masthead-nav {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  padding: 10px 0 14px;
+  border-top: 1px solid var(--rule);
+  margin-top: 8px;
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.masthead-nav a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.masthead-nav a:hover {
+  color: var(--rust);
+}

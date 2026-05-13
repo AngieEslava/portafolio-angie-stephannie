@@ -1,0 +1,46 @@
+.filosofia {
+  padding: 48px 60px;
+  border-top: 1px solid var(--rule);
+  margin-top: 40px;
+}
+
+.filosofia-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 5vw, 56px);
+  font-weight: 900;
+  line-height: 1.05;
+  margin-bottom: 32px;
+  max-width: 520px;
+  color: var(--ink);
+}
+
+.filosofia-heading .subtitulo {
+  color: var(--muted);
+  font-weight: 400;
+  font-style: normal;
+  font-size: 0.65em;
+  display: block;
+}
+
+.filosofia-heading em {
+  font-style: italic;
+  color: var(--rust);
+  display: block;
+}
+
+.cols-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.cols-2 p + p {
+  margin-top: 14px;
+}
+
+.cols-2 em {
+  color: var(--rust);
+  font-style: italic;
+}

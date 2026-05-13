@@ -1,0 +1,130 @@
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 40px 60px 0;
+}
+
+.section-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.section-rule {
+  flex: 1;
+  height: 1px;
+  background: var(--rule);
+}
+
+.section-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 10px;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.obras-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--rule);
+  border-left: 1px solid var(--rule);
+  margin: 20px 60px 0;
+}
+
+.obra-card {
+  border-right: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  overflow: hidden;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.obra-card:hover {
+  background: var(--cream);
+}
+
+.obra-img-placeholder {
+  width: 100%;
+  aspect-ratio: 4/3;
+  background: var(--cream);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 8px;
+  border-bottom: 1px solid var(--rule);
+  transition: background 0.3s;
+}
+
+.obra-card:hover .obra-img-placeholder {
+  background: #e8e0cc;
+}
+
+.placeholder-icon {
+  font-size: 32px;
+  opacity: 0.3;
+}
+
+.placeholder-text {
+  font-family: 'Space Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--muted);
+  opacity: 0.6;
+}
+
+.obra-info {
+  padding: 16px 20px 20px;
+}
+
+.obra-tipo {
+  font-family: 'Space Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rust);
+  margin-bottom: 6px;
+}
+
+.obra-titulo {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+
+.obra-desc {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.obra-img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+  filter: sepia(15%) contrast(1.05);
+  transition: filter 0.3s, transform 0.4s;
+}
+
+.obra-card:hover .obra-img {
+  filter: sepia(0%) contrast(1.1);
+  transform: scale(1.02);
+}
+
+.obra-cta {
+  padding: 8px 20px 14px;
+  font-family: 'Space Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--rust);
+}

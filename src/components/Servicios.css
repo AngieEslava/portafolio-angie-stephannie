@@ -1,0 +1,62 @@
+.servicios {
+  margin: 40px 60px 0;
+  border: 3px double var(--ink);
+  padding: 36px 40px;
+  position: relative;
+}
+
+.servicios-label {
+  position: absolute;
+  top: -10px;
+  left: 40px;
+  background: var(--paper);
+  padding: 0 12px;
+  font-family: 'Space Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--rust);
+}
+
+.servicios-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-style: italic;
+  font-weight: 400;
+  margin-bottom: 24px;
+  color: var(--muted);
+}
+
+.servicios-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.servicio-item {
+  border-top: 2px solid var(--rust);
+  padding-top: 16px;
+}
+
+.servicio-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 900;
+  color: var(--cream);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.servicio-titulo {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+.servicio-desc {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.55;
+}
